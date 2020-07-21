@@ -1,10 +1,10 @@
 ## Directory Structure  
-## Directory Structure
-src/  
+```
+src/    
 ├── App.vue  
 ├── assets  
 │   ├── avatar.png  
-│   ├── icons  
+│   ├── icons  // All icons are in this directory.
 │   │   ├── FacebookIcon.vue  
 │   │   ├── GithubIcon.vue  
 │   │   ├── GoogleIcon.vue  
@@ -25,4 +25,5 @@ src/
 │   └── Timer  
 │       └── index.vue  
 ├── main.js  
-└── routes.js  
+└── routes.js 
+```
