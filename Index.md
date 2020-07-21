@@ -1,4 +1,4 @@
-## Directory Structure  
+## Directory Structure   
 ```
 src/    
 ├── App.vue  
@@ -26,4 +26,11 @@ src/
 │       └── index.vue  
 ├── main.js  
 └── routes.js 
+```
+
+## Frameworks  
+```
+　・　Vue.js
+　・　Bootstrap  
+　・　Firebase
 ```
