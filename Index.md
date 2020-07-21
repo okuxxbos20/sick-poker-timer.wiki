@@ -4,7 +4,7 @@ src/
 ├── App.vue  
 ├── assets  
 │   ├── avatar.png  
-│   ├── icons  // All icons are in this directory.
+│   ├── icons                     // All icons are in this directory.
 │   │   ├── FacebookIcon.vue  
 │   │   ├── GithubIcon.vue  
 │   │   ├── GoogleIcon.vue  
